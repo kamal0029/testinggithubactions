@@ -1,0 +1,13 @@
+name: hello
+on:
+  push:
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print kamal
+        run: echo "Hello world"
+
+    
